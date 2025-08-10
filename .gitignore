@@ -1,0 +1,20 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# Eclipse project files
+.project
+.classpath
+.settings/
+
+# Binaries directory
+bin/
+
+# Maven output directory
+target/
+
+# Gradle
+.gradle
+build/
